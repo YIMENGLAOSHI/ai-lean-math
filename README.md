@@ -14,6 +14,7 @@ AI 数学与 Lean 4 生态盘点 + 接口缺口猜想。
 ```
 docs/ai_lean_landscape.md          仓库盘点
 docs/interface_gap_conjectures.md  接口缺口猜想
+docs/m0_formal_verification.md     M0 形式化判定回路（本机已编译验证）
 scripts/fetch_ai_lean_landscape.py 盘点数据采集脚本
 data/ai_lean_repos.json            采集结果（2026-12-20）
 INDEX.md                           索引与阅读顺序
@@ -24,6 +25,7 @@ INDEX.md                           索引与阅读顺序
 - 仓库数据来自 GitHub REST API 与 `codeload` 源码包，不引用新闻描述。
 - `sorry`/`axiom` 用 `grep` 统计，含注释与测试文件；口径写在盘点文档第 1 节。
 - 本机没有 Lean 工具链，所有“编译”结论均为“未验证”；只有在看到定理名或编译结果时才写“已证明”。
+- 2026-12-21 更新：本机已装 Lean 4.37.1，并产出首个经本机编译的判定回路 `YIMENGLAOSHI/proof-kernel-m0`（见 `docs/m0_formal_verification.md`）。这不改变既有盘点文档对被检索仓库的“未验证”口径——M0 验证的是自建复形。
 
 ## 复现
 
