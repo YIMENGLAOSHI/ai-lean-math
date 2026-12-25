@@ -1,5 +1,9 @@
 # ai-lean-math
 
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-24 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/ai-lean-math/commits/main) · **地基线 · TOE-SYLVA**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
+
 AI 数学与 Lean 4 生态盘点 + 接口缺口猜想。
 
 本仓库只做两件事：
